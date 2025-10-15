@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Completo: Protegendo-se Contra Phishing</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            line-height: 1.8;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #161b22;
+            border-radius: 12px;
+            padding: 60px 50px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #58a6ff;
+            margin-bottom: 30px;
+            line-height: 1.3;
+            font-weight: 700;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: #79c0ff;
+            margin-top: 50px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            border-bottom: 2px solid #30363d;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            color: #8b949e;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 20px;
+            text-align: justify;
+            color: #c9d1d9;
+        }
+
+        strong {
+            color: #79c0ff;
+            font-weight: 600;
+        }
+
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            line-height: 1.7;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background-color: #0d1117;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th {
+            background-color: #21262d;
+            color: #58a6ff;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+            border-bottom: 2px solid #30363d;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #30363d;
+            color: #c9d1d9;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover {
+            background-color: #161b22;
+        }
+
+        .hero-image {
+            width: 100%;
+            max-width: 700px;
+            height: auto;
+            border-radius: 12px;
+            margin: 30px auto;
+            display: block;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+        }
+
+        .inline-image {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            border-radius: 8px;
+            margin: 25px auto;
+            display: block;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .highlight-box {
+            background-color: #1c2128;
+            border-left: 4px solid #58a6ff;
+            padding: 20px 25px;
+            margin: 25px 0;
+            border-radius: 6px;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+        }
+
+        a {
+            color: #58a6ff;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: #79c0ff;
+            text-decoration: underline;
+        }
+
+        .references {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 2px solid #30363d;
+        }
+
+        .references h2 {
+            border-bottom: none;
+            margin-top: 0;
+        }
+
+        .references ol {
+            margin-left: 20px;
+        }
+
+        .references li {
+            margin-bottom: 10px;
+        }
+
+        code {
+            background-color: #1c2128;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #79c0ff;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 25px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            h3 {
+                font-size: 1.2rem;
+            }
+
+            table {
+                font-size: 0.9rem;
+            }
+
+            th, td {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Guia Completo: Protegendo-se Contra Phishing e Mantendo Suas Contas Seguras</h1>
+        
+        <img src="assets/security_lock.png" alt="Segurança Digital" class="hero-image">
+        
+        <p>A segurança digital é uma preocupação crescente em um mundo cada vez mais conectado. Entre as ameaças mais persistentes e destrutivas, o <strong>phishing</strong> se destaca como uma das principais táticas utilizadas por cibercriminosos para roubar informações confidenciais. Este guia detalhado visa equipá-lo com o conhecimento e as práticas essenciais para identificar, evitar ataques de phishing e fortalecer a segurança de todas as suas contas online.</p>
+
+        <h2>O Que é Phishing?</h2>
+        
+        <p><strong>Phishing</strong> é uma forma de fraude online onde um atacante se disfarça de uma entidade confiável (como um banco, empresa de tecnologia, ou serviço online) em uma comunicação eletrônica, geralmente e-mail, mensagem de texto (smishing) ou chamada telefônica (vishing). O objetivo é enganar a vítima para que ela revele informações pessoais, como senhas, números de cartão de crédito ou outros dados sensíveis.</p>
+
+        <img src="assets/phishing_hook.jpg" alt="Ilustração de Phishing" class="inline-image">
+
+        <p>Os ataques de phishing exploram a confiança e a urgência, frequentemente utilizando táticas de engenharia social para criar uma sensação de medo, curiosidade ou oportunidade.</p>
+
+        <h3>Tipos Comuns de Ataques de Phishing</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Tipo de Phishing</th>
+                    <th>Descrição</th>
+                    <th>Exemplo Comum</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Phishing por E-mail</strong></td>
+                    <td>O mais comum. Mensagens em massa que parecem vir de fontes legítimas.</td>
+                    <td>E-mail do "seu banco" solicitando a verificação de dados devido a uma "atividade suspeita".</td>
+                </tr>
+                <tr>
+                    <td><strong>Spear Phishing</strong></td>
+                    <td>Ataque direcionado a um indivíduo ou organização específica, com informações personalizadas para aumentar a credibilidade.</td>
+                    <td>E-mail do "CEO" para um funcionário solicitando a transferência urgente de fundos.</td>
+                </tr>
+                <tr>
+                    <td><strong>Whaling</strong></td>
+                    <td>Uma forma de spear phishing direcionada a executivos de alto nível (baleias) ou indivíduos de grande valor.</td>
+                    <td>E-mail de intimação judicial falsa ou comunicação de crise empresarial.</td>
+                </tr>
+                <tr>
+                    <td><strong>Smishing</strong></td>
+                    <td>Phishing realizado através de mensagens de texto (SMS).</td>
+                    <td>Mensagem de texto sobre um "problema" com a entrega de um pacote, com um link malicioso.</td>
+                </tr>
+                <tr>
+                    <td><strong>Vishing</strong></td>
+                    <td>Phishing realizado através de chamadas telefônicas (voz).</td>
+                    <td>Ligação de um "suporte técnico" solicitando acesso remoto ao seu computador.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Dicas Essenciais para Não Cair em Phishing</h2>
+
+        <p>A melhor defesa contra o phishing é a <strong>conscientização</strong> e o <strong>ceticismo</strong>. Adote as seguintes práticas para se proteger:</p>
+
+        <ol>
+            <li>
+                <strong>Verifique o Remetente e o Endereço de E-mail:</strong>
+                <ul>
+                    <li>Sempre inspecione o endereço de e-mail completo do remetente. Criminosos usam endereços que se parecem com os legítimos, mas com pequenas alterações (ex: <code>suporte@banco-brasil.com</code> em vez de <code>suporte@bancodobrasil.com</code>).</li>
+                    <li>Se o e-mail for de uma empresa que você conhece, mas o endereço for genérico (ex: <code>gmail.com</code>, <code>outlook.com</code>), desconfie.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Passe o Mouse sobre Links:</strong>
+                <ul>
+                    <li><strong>NUNCA</strong> clique em um link sem antes verificar para onde ele realmente leva.</li>
+                    <li>Passe o cursor do mouse sobre o link (sem clicar) e observe o URL que aparece na barra de status do seu navegador ou cliente de e-mail. Se o URL parecer suspeito ou não corresponder ao site da empresa, não clique.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Desconfie de Urgência e Ameaças:</strong>
+                <ul>
+                    <li>Phishing frequentemente usa linguagem alarmante ("Sua conta será suspensa!", "Cobrança não autorizada detectada!") para forçar uma ação imediata e impedir que você pense racionalmente.</li>
+                    <li>Empresas legítimas raramente solicitam informações confidenciais ou urgentes por e-mail.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Não Forneça Informações Confidenciais:</strong>
+                <ul>
+                    <li>Se um e-mail ou mensagem solicitar sua senha, número de cartão de crédito, ou código de segurança, <strong>pare</strong>.</li>
+                    <li>Sites legítimos de serviços financeiros ou e-commerce sempre terão um <strong>cadeado</strong> na barra de endereço e começarão com <code>https://</code>.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Use Canais Oficiais para Verificação:</strong>
+                <ul>
+                    <li>Se você receber uma comunicação suspeita de um banco ou serviço, não use os links ou números de telefone fornecidos na mensagem.</li>
+                    <li>Em vez disso, abra seu navegador, digite o endereço oficial do site (ou use o aplicativo oficial) e faça login para verificar se há alertas ou mensagens.</li>
+                </ul>
+            </li>
+        </ol>
+
+        <h2>Exemplos Práticos de Phishing</h2>
+
+        <p>Observar exemplos reais de ataques de phishing é fundamental para desenvolver um "olho clínico" e identificar as táticas mais comuns. Note os sinais de alerta em cada um, como endereços de e-mail suspeitos, links que não correspondem ao domínio da empresa e a linguagem de urgência ou ameaça.</p>
+
+        <h3>Exemplo 1: Alerta de Conta Suspensa (Urgência e Ameaça)</h3>
+        <img src="assets/phishing_example_1.png" alt="Exemplo de e-mail de phishing com alerta de conta suspensa" class="inline-image">
+        <p style="text-align: center; font-style: italic; font-size: 0.9em; color: #8b949e;">Este e-mail tenta criar pânico ao alegar que a conta foi suspensa, forçando o usuário a clicar no link malicioso para "resolver" o problema.</p>
+
+        <h3>Exemplo 2: Solicitação de Verificação de Dados (Falsa Legitimidade)</h3>
+        <img src="assets/phishing_example_2.jpg" alt="Exemplo de e-mail de phishing solicitando verificação de dados" class="inline-image">
+        <p style="text-align: center; font-style: italic; font-size: 0.9em; color: #8b949e;">Apesar de parecer legítimo, este tipo de e-mail solicita que o usuário insira credenciais em uma página falsa, roubando as informações de login.</p>
+
+        <img src="assets/phishing_login.jpg" alt="Proteção de Login" class="inline-image">
+
+        <h2>Como Manter Suas Contas Seguras</h2>
+
+        <p>A segurança das suas contas vai além de evitar o phishing. Implementar as seguintes medidas de segurança robustas é crucial:</p>
+
+        <h3>1. Autenticação de Dois Fatores (2FA)</h3>
+
+        <div class="highlight-box">
+            <p>A <strong>Autenticação de Dois Fatores (2FA)</strong> ou <strong>Múltiplos Fatores (MFA)</strong> é a defesa mais importante contra o roubo de senhas. Mesmo que um atacante descubra sua senha, ele não conseguirá acessar sua conta sem o segundo fator.</p>
+        </div>
+
+        <ul>
+            <li><strong>O que é:</strong> Exige uma segunda forma de verificação além da senha, como um código enviado para o seu celular, um token gerado por um aplicativo (ex: Google Authenticator, Authy) ou uma chave de segurança física.</li>
+            <li><strong>Recomendação:</strong> Ative o 2FA em <strong>todas</strong> as contas que o suportam, especialmente e-mail, redes sociais e serviços financeiros. <strong>Aplicativos autenticadores</strong> são mais seguros do que códigos enviados por SMS.</li>
+        </ul>
+
+        <h3>2. Senhas Fortes e Únicas</h3>
+
+        <p>A prática de usar a mesma senha para várias contas é um risco enorme. Se uma conta for comprometida, todas as outras estarão vulneráveis.</p>
+
+        <ul>
+            <li><strong>Força:</strong> Uma senha forte deve ter pelo menos 12 caracteres, incluindo uma mistura de letras maiúsculas e minúsculas, números e símbolos.</li>
+            <li><strong>Exclusividade:</strong> Use uma <strong>senha única</strong> para cada serviço.</li>
+            <li><strong>Gerenciadores de Senhas:</strong> Utilize um gerenciador de senhas (ex: 1Password, LastPass, Bitwarden) para criar, armazenar e preencher automaticamente senhas complexas e únicas. Isso elimina a necessidade de memorizar dezenas de senhas.</li>
+        </ul>
+
+        <h3>3. Mantenha o Software Atualizado</h3>
+
+        <p>Atualizações de software não trazem apenas novos recursos; elas corrigem <strong>vulnerabilidades de segurança</strong> que os criminosos podem explorar.</p>
+
+        <ul>
+            <li>Mantenha seu sistema operacional (Windows, macOS, Linux, Android, iOS), navegadores e todos os aplicativos de segurança (antivírus, firewall) sempre atualizados.</li>
+            <li>Ative as atualizações automáticas sempre que possível.</li>
+        </ul>
+
+        <h3>4. Cuidado com Redes Wi-Fi Públicas</h3>
+
+        <p>Redes Wi-Fi públicas e não seguras (como em cafés ou aeroportos) podem ser monitoradas por atacantes.</p>
+
+        <ul>
+            <li>Evite acessar contas sensíveis (banco, e-mail) em redes públicas.</li>
+            <li>Se precisar usar uma rede pública, utilize uma <strong>Rede Privada Virtual (VPN)</strong> para criptografar seu tráfego.</li>
+        </ul>
+
+        <h2>Conclusão</h2>
+
+        <p>A segurança digital é um esforço contínuo. Ao combinar o ceticismo vigilante contra o phishing com a implementação de medidas de segurança robustas, como 2FA e senhas únicas, você pode reduzir drasticamente o risco de se tornar uma vítima de cibercrime. Mantenha-se informado e proteja seu patrimônio digital.</p>
+
+        <div class="references">
+            <h2>Referências</h2>
+            <ol>
+                <li><a href="https://www.kaspersky.com.br/resource-center/definitions/what-is-phishing" target="_blank">O que é Phishing? - Kaspersky</a></li>
+                <li><a href="https://www.microsoft.com/pt-br/security/blog/2022/07/26/como-criar-senhas-fortes-e-seguras/" target="_blank">Como criar senhas fortes - Microsoft</a></li>
+                <li><a href="https://www.google.com/intl/pt-BR/landing/2step/" target="_blank">Autenticação de dois fatores - Google</a></li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>
+
